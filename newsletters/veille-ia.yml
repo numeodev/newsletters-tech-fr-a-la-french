@@ -1,0 +1,8 @@
+nom: Veille IA
+url: https://veille.sidelabs.fr
+description: 'Veille quotidienne de l''actualité de l''IA en français : au plus huit sujets à 6 h, du lundi au samedi, chacun résumé et relié à ses sources, chiffres vérifiés contre la source.'
+thematiques: [ia, dev]
+frequence: quotidienne
+auteur: Hugo Plottu
+flux: https://veille.sidelabs.fr/rss.xml
+gratuite: true
