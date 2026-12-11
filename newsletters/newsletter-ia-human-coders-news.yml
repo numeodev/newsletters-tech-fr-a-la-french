@@ -1,0 +1,8 @@
+nom: Newsletter IA de Human Coders News
+url: https://news.humancoders.com/newsletter/ia
+description: "Chaque jeudi, l'IA qui sert quand on code : agents de code, MCP, nouveaux modèles, retours d'expérience. Liens choisis par des devs, titre et résumé en français."
+thematiques: [ia, dev]
+frequence: hebdomadaire
+auteur: Human Coders
+flux: https://news.humancoders.com/t/ia/items/feed
+gratuite: true
