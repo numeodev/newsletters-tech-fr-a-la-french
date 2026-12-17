@@ -24,6 +24,7 @@ Un répertoire ouvert et collaboratif des newsletters tech en français, d’où
 
 ### Intelligence artificielle
 
+- **[Le Signal](https://codelynx.dev/lesignal)** : Chaque semaine, Melvyn Malherbe sélectionne trois à cinq actualités sur l’IA, le produit, la tech ou la sécurité et explique ce qu’elles changent pour les lecteurs. _(hebdomadaire, par Melvyn Malherbe (Melvynx))_
 - **[Newsletter de Florian Bruniaux](https://www.florian.bruniaux.com/fr/newsletter/)** : Newsletter de Florian Bruniaux (Fractional Chief AI Officer) sur le travail avec les agents IA : retours de terrain, exemples de config et contrôles à appliquer dans vos repos. _(hebdomadaire, par Florian Bruniaux)_
 - **[Newsletter IA de Human Coders News](https://news.humancoders.com/newsletter/ia)** : Chaque jeudi, l'IA qui sert quand on code : agents de code, MCP, nouveaux modèles, retours d'expérience. Liens choisis par des devs, titre et résumé en français. _(hebdomadaire, par Human Coders)_
 - **[Out of the box](https://martindufresne.substack.com/)** : Un regard critique et sans filtre sur l'IA, la tech et le code. Entre design et enseignement, explorons ce que les machines font à notre expertise. _(hebdomadaire, par Martin Dufresne)_
@@ -46,7 +47,7 @@ Un répertoire ouvert et collaboratif des newsletters tech en français, d’où
 - **[Repost_](https://repost.hypotheses.org/liste-de-diffusion)** : Blog du Centre Internet et Société du CNRS : analyses, extraits et vidéos de chercheurs sur l’IA et le numérique dans la société (éducation, politique, création, santé). _(irreguliere, par Centre Internet et Société (CIS) du CNRS, éditorial coordonné par Charline Zeitoun)_
 - **[Veille de la semaine](https://guikingone.substack.com/)** : Un récapitulatif hebdomadaire des articles / tweet / sujets marquants _(hebdomadaire, par Guillaume Loulier)_
 
-_20 newsletters référencées._
+_21 newsletters référencées._
 <!-- LISTE:FIN -->
 
 ## Contribuer
